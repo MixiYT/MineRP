@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:cloth"
+    },
+    "b": {
+      "item": "minerp:blue_fabric"
+    },
+    "c": {
+      "item": "minerp:yellow_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:sailor_armor_helmet",
+    "count": 1
+  }
+}

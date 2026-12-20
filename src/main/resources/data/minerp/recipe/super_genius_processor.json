@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "pt"
+  ],
+  "key": {
+    "p": {
+      "item": "minerp:genius_processor"
+    },
+    "t": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "minerp:super_genius_processor"
+  }
+}

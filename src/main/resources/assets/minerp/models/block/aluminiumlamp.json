@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minerp:block/aluminium_lamp",
+    "up": "minerp:block/aluminium_lamp",
+    "north": "minerp:block/aluminium_lamp",
+    "east": "minerp:block/aluminium_lamp",
+    "south": "minerp:block/aluminium_lamp",
+    "west": "minerp:block/aluminium_lamp",
+    "particle": "minerp:block/aluminium_lamp"
+  },
+  "render_type": "solid"
+}

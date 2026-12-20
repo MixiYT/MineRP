@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "a a",
+    "d d",
+    "b b"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:blue_fabric"
+    },
+    "b": {
+      "item": "minerp:black_fabric"
+    },
+    "d": {
+      "item": "minerp:dense_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:guard_boots",
+    "count": 1
+  }
+}

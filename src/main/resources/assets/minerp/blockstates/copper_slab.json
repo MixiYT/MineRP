@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minerp:block/copper_slab"
+    },
+    "type=top": {
+      "model": "minerp:block/copper_slab_top"
+    },
+    "type=double": {
+      "model": "minerp:block/copper_slab_full"
+    }
+  }
+}

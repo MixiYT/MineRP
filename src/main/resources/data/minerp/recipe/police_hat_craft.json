@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "c c"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:dense_fabric"
+    },
+    "b": {
+      "item": "minerp:yellow_fabric"
+    },
+    "c": {
+      "item": "minerp:blue_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:police_armor_helmet",
+    "count": 1
+  }
+}

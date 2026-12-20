@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minerp:aluminium_multi_tool",
+    "minerp:aluminum_axe",
+    "minerp:blood_axe",
+    "minerp:copper_axe",
+    "minerp:copper_multi_tool",
+    "minerp:iridium_multi_tool"
+  ]
+}

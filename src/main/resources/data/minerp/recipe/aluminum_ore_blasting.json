@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 0.35,
+  "cookingtime": 80,
+  "ingredient": {
+    "item": "minerp:aluminum_ore"
+  },
+  "result": {
+    "id": "minerp:aluminum_ingot"
+  }
+}

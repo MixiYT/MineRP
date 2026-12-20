@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minerp:item/basic_boots",
+    "layer1": "minerp:item/basic_boots_overlay"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "abc",
+    "bde",
+    "cba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:gray_concrete"
+    },
+    "b": {
+      "item": "minerp:aluminum_block"
+    },
+    "c": {
+      "item": "minecraft:red_concrete"
+    },
+    "d": {
+      "item": "minerp:classic_bank_card"
+    },
+    "e": {
+      "item": "minecraft:stone_button"
+    }
+  },
+  "result": {
+    "id": "minerp:soda_machine",
+    "count": 1
+  }
+}

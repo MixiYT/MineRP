@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "minerp:lapis_dagger"
+    },
+    "title": {
+      "translate": "advancements.lapic_dagger_achivment.title"
+    },
+    "description": {
+      "translate": "advancements.lapic_dagger_achivment.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "lapic_dagger_achivment_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minerp:lapis_dagger",
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "minerp:aluminium_dagger"
+}

@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:aluminium_multi_tool"
+    },
+    "b": {
+      "item": "minecraft:iron_shovel"
+    },
+    "c": {
+      "item": "minecraft:lapis_block"
+    },
+    "d": {
+      "item": "minecraft:iron_pickaxe"
+    },
+    "e": {
+      "item": "minecraft:iron_sword"
+    },
+    "f": {
+      "item": "minecraft:iron_axe"
+    },
+    "g": {
+      "item": "minecraft:redstone_block"
+    },
+    "h": {
+      "item": "minecraft:iron_hoe"
+    },
+    "i": {
+      "item": "minerp:copper_multi_tool"
+    }
+  },
+  "result": {
+    "id": "minerp:upgrade_multi_tool",
+    "count": 2
+  }
+}

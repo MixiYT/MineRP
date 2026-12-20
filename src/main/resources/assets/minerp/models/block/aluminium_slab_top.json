@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "minerp:block/aluminum_ore_block",
+    "bottom": "minerp:block/aluminum_ore_block",
+    "top": "minerp:block/aluminum_ore_block",
+    "side": "minerp:block/aluminum_ore_block"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minerp:block/copper_ore_block",
+    "up": "minerp:block/copper_ore_block",
+    "north": "minerp:block/copper_decor_1",
+    "east": "minerp:block/copper_decor_1",
+    "south": "minerp:block/copper_decor_1",
+    "west": "minerp:block/copper_decor_1",
+    "particle": "minerp:block/copper_ore_block"
+  },
+  "render_type": "solid"
+}

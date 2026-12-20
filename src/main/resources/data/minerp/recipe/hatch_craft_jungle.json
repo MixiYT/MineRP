@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:jungle_log"
+    }
+  },
+  "result": {
+    "id": "minecraft:jungle_pressure_plate",
+    "count": 4
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WLW",
+    " I ",
+    " I "
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:iron_bars"
+    },
+    "L": {
+      "item": "minecraft:lightning_rod"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "minerp:power_pole",
+    "count": 4
+  }
+}

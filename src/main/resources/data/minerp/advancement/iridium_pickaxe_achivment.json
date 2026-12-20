@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minerp:iridium_pickaxe"
+    },
+    "title": {
+      "translate": "advancements.iridium_pickaxe_achivment.title"
+    },
+    "description": {
+      "translate": "advancements.iridium_pickaxe_achivment.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "iridium_pickaxe_achivment_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "minerp:iridium_ingot_achivment"
+}

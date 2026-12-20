@@ -1,0 +1,9 @@
+{
+  "parent": "block/orientable",
+  "textures": {
+    "top": "minerp:block/postamat_side",
+    "front": "minerp:block/postamat_front",
+    "side": "minerp:block/postamat_side",
+    "particle": "minerp:block/postamat_side"
+  }
+}

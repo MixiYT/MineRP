@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minerp:block/aluminum_ore_block",
+    "up": "minerp:block/aluminum_ore_block",
+    "north": "minerp:block/aliminium_decor1",
+    "east": "minerp:block/aliminium_decor1",
+    "south": "minerp:block/aliminium_decor1",
+    "west": "minerp:block/aliminium_decor1",
+    "particle": "minerp:block/aluminum_ore_block"
+  },
+  "render_type": "solid"
+}

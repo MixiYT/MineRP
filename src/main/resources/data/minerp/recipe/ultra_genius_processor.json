@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "pt"
+  ],
+  "key": {
+    "p": {
+      "item": "minerp:super_genius_processor"
+    },
+    "t": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "minerp:ultra_genius_processor"
+  }
+}

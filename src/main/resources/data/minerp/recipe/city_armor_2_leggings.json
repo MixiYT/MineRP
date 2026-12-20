@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ada",
+    "a a",
+    "b b"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:gray_fabric"
+    },
+    "b": {
+      "item": "minerp:black_fabric"
+    },
+    "d": {
+      "item": "minerp:dense_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:city_armor_2_leggings",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aaa",
+    "bdb"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:black_fabric"
+    },
+    "b": {
+      "item": "minerp:blue_fabric"
+    },
+    "d": {
+      "item": "minerp:dense_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:fsb_helmet",
+    "count": 1
+  }
+}

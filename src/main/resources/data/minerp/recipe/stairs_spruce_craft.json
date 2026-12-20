@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "stairs_large",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:spruce_log"
+    }
+  },
+  "result": {
+    "id": "minecraft:spruce_stairs",
+    "count": 16
+  }
+}

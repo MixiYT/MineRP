@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:acacia_wood",
+    "minecraft:stripped_spruce_wood",
+    "minecraft:spruce_wood",
+    "minecraft:jungle_wood",
+    "minecraft:dark_oak_wood",
+    "minecraft:stripped_cherry_wood",
+    "minecraft:mangrove_wood",
+    "minecraft:stripped_dark_oak_wood",
+    "minecraft:stripped_jungle_wood",
+    "minecraft:oak_wood",
+    "minecraft:stripped_oak_wood",
+    {
+      "id": "#minecraft:wood",
+      "required": false
+    },
+    "minecraft:stripped_mangrove_wood",
+    "minecraft:stripped_birch_wood",
+    "minecraft:cherry_wood",
+    "minecraft:stripped_acacia_wood",
+    "minecraft:birch_wood"
+  ]
+}

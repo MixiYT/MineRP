@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:cloth"
+    },
+    "b": {
+      "item": "minerp:tyre"
+    },
+    "c": {
+      "item": "minerp:knitting_brush"
+    }
+  },
+  "result": {
+    "id": "minerp:dense_fabric",
+    "count": 2
+  }
+}

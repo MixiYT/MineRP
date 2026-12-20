@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minerp:hammer"
+    },
+    {
+      "item": "minerp:aluminum_ingot"
+    }
+  ],
+  "result": {
+    "id": "minerp:aluminum_plate",
+    "count": 2
+  }
+}

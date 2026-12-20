@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minerp:iridium_ingot"
+    },
+    "title": {
+      "translate": "advancements.iridium_ingot_achivment.title"
+    },
+    "description": {
+      "translate": "advancements.iridium_ingot_achivment.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "iridium_ingot_achivment_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minerp:iridium_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "minerp:crystal_pickaxe"
+}

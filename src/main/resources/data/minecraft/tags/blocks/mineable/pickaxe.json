@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "minerp:aluminum_trash_can",
+    "minerp:copper_trash_can",
+    "minerp:metal_restart_block",
+    "minerp:restart_block",
+    "minerp:aluminiumlamp",
+    "minerp:copperlamp",
+    "minerp:aluminium_slab",
+    "minerp:copper_slab",
+    "minerp:aluminium_stairs",
+    "minerp:copper_stairs",
+    "minerp:aluminium_grid_block",
+    "minerp:copper_grid_block",
+    "minerp:aluminum_block",
+    "minerp:aluminum_ore"
+  ]
+}

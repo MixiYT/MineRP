@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minerp:veinminer",
+    "minerp:berserk",
+    "minerp:runaway",
+    "minerp:excavator",
+    "minerp:collector",
+    "minerp:fortitude",
+    "minerp:smelter"
+  ]
+}

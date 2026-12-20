@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minerp:britain_armor_chestplate",
+    "minerp:finland_armor_chestplate",
+    "minerp:norway_armor_chestplate",
+    "minerp:sweden_armor_chestplate",
+    "minerp:italy_armor_chestplate"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "cash_machine_sound_1": {
+    "sounds": [
+      {
+        "name": "minerp:cash-machine-sound-effect",
+        "stream": false
+      }
+    ]
+  },
+  "cash_machine_sound_2": {
+    "sounds": [
+      {
+        "name": "minerp:brosaniie_moniet_v_avtomat--online-audio-convert.com",
+        "stream": false
+      }
+    ]
+  },
+  "strike_axe": {
+    "sounds": [
+      {
+        "name": "minerp:rezkiy-tochnyiy-udar-toporom-po-tseli",
+        "stream": false
+      }
+    ]
+  },
+  "lihting_sound": {
+    "sounds": [
+      {
+        "name": "minerp:2b4659ed197f83f_1",
+        "stream": false
+      }
+    ]
+  },
+  "wallet_open": {
+    "sounds": [
+      {
+        "name": "minerp:wallet-leather-open-simple_1",
+        "stream": false
+      }
+    ]
+  },
+  "mobile_start": {
+    "sounds": [
+      {
+        "name": "minerp:d311efd0820537a",
+        "stream": false
+      }
+    ]
+  },
+  "smashmouth_allstar": {
+    "subtitle": "subtitles.smashmouth_allstar",
+    "sounds": [
+      {
+        "name": "minerp:smash_mouth_-_all_star",
+        "stream": true
+      }
+    ]
+  },
+  "sxcbeastphonk": {
+    "subtitle": "subtitles.sxcbeastphonk",
+    "sounds": [
+      {
+        "name": "minerp:sxcredmane_-_beast_phonk",
+        "stream": true
+      }
+    ]
+  },
+  "minecraftphonk": {
+    "subtitle": "subtitles.minecraftphonk",
+    "sounds": [
+      {
+        "name": "minerp:dvxrk_lxngvx_kxpkx_-_minecraft_phonk",
+        "stream": true
+      }
+    ]
+  },
+  "jopkasorokdva": {
+    "subtitle": "subtitles.jopkasorokdva",
+    "sounds": [
+      {
+        "name": "minerp:5opka_-_42",
+        "stream": true
+      }
+    ]
+  },
+  "badpiggestheme": {
+    "subtitle": "subtitles.badpiggestheme",
+    "sounds": [
+      {
+        "name": "minerp:bad_piggies_main_theme",
+        "stream": true
+      }
+    ]
+  },
+  "metalpipephonk": {
+    "subtitle": "subtitles.metalpipephonk",
+    "sounds": [
+      {
+        "name": "minerp:xonthebeat_metalpipephonk",
+        "stream": true
+      }
+    ]
+  },
+  "undertale_shoptheme": {
+    "subtitle": "subtitles.undertale_shoptheme",
+    "sounds": [
+      {
+        "name": "minerp:undertale_shoptheme",
+        "stream": true
+      }
+    ]
+  },
+  "undretale_fallendown": {
+    "subtitle": "subtitles.undretale_fallendown",
+    "sounds": [
+      {
+        "name": "minerp:undertale_fallendown",
+        "stream": true
+      }
+    ]
+  }
+}

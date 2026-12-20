@@ -1,0 +1,76 @@
+package minerp.data;
+
+import java.util.*;
+import net.minecraft.nbt.CompoundTag;
+import minerp.data.MinerpNetworkData.PostamatCluster;
+
+public final class DeliveryTest {
+	public static void main(String[] args) {
+		boolean[] grid = new boolean[54];
+		grid[0] = true;
+		assert Delivery.fit(grid,3) == 1;
+		Arrays.fill(grid,true);
+		for(int i : new int[]{8,9,17,18}) grid[i]=false;
+		assert Delivery.fit(grid,2) == -1 : "Rectangle wrapped across rows";
+		for(int i : new int[]{34,35,43,44,52,53}) grid[i]=false;
+		assert Delivery.fit(grid,2) == 34;
+		assert Delivery.fit(grid,3) == -1;
+		assert Delivery.size(16)==1 && Delivery.size(17)==2;
+		assert Delivery.size(128)==2 && Delivery.size(129)==3;
+		long start=12345;
+		assert MinerpNetworkData.offerTime(start,7200,"Fast")==start;
+		assert MinerpNetworkData.offerTime(start,24000,"Standard")==start+12000;
+		assert MinerpNetworkData.offerTime(start,71999,"Standard")==start+36000;
+		var buyer=UUID.randomUUID();
+		var courier=UUID.randomUUID();
+		var dest=new PostamatCluster("town:city:1,0",16,64,0,"Post");
+		var wrong=new PostamatCluster("other:city:warehouse@1",15,64,0,"Wrong");
+		var store=new PostamatCluster("town:city:warehouse@2",0,0,2,"Store");
+		assert Delivery.pickup(List.of(wrong),dest)==null;
+		assert Delivery.pickup(List.of(store,wrong),dest)==store;
+		var data=new MinerpNetworkData();
+		var job=new CompoundTag();
+		job.putUUID("recipient",buyer);
+		job.putString("from",store.key);
+		job.putString("to",dest.key);
+		job.putLong("layDue",start+7200);
+		job.putLong("expires",1);
+		assert !Delivery.hasSource(data,job);
+		data.warehouses.put(store.key,store);
+		assert Delivery.hasSource(data,job);
+		assert !Delivery.available(job,buyer,"town:city",999,start);
+		assert !Delivery.available(job,courier,"other:city",999,start);
+		assert Delivery.available(job,courier,"town:city",999,start+7199);
+		assert !Delivery.available(job,courier,"town:city",999,start+7200);
+		job.putUUID("courier",courier);
+		job.putBoolean("picked",true);
+		assert !Delivery.available(job,UUID.randomUUID(),"town:city",999,start);
+		Delivery.jobs(data).add(job);
+		data.setDirty(false);
+		Delivery.rememberCourier(data,job,4444);
+		assert data.isDirty();
+		var restored=MinerpNetworkData.load(data.save(new CompoundTag(),null),null);
+		var saved=Delivery.jobs(restored).getCompound(0);
+		assert saved.getLong("seen")==4444 && Delivery.hasSource(restored,saved);
+		Delivery.abandon(restored,saved);
+		assert !saved.contains("picked") && saved.getLong("id")!=job.getLong("id");
+		assert Delivery.available(saved,courier,"town:city",5555,start+7199);
+		assert Delivery.expired(saved,5555,start+7200);
+		var legacy=new CompoundTag();
+		var points=new net.minecraft.nbt.ListTag();
+		var point=new CompoundTag();
+		point.putString("Key","city:1,0");
+		points.add(point);
+		legacy.put("Clusters",points);
+		var migrated=MinerpNetworkData.load(legacy,null);
+		var route=new CompoundTag();
+		route.putString("to","city:1,0");
+		Delivery.jobs(migrated).add(route);
+		migrated.resolveDimensions(List.of("minecraft:overworld","town:city"));
+		assert migrated.getCluster(dest.key)!=null && route.getString("to").equals(dest.key);
+		var ambiguous=MinerpNetworkData.load(legacy,null);
+		ambiguous.resolveDimensions(List.of("town:city","other:city"));
+		assert ambiguous.getCluster("city:1,0")!=null && ambiguous.getCluster(dest.key)==null;
+		System.out.println("Delivery checks passed");
+	}
+}

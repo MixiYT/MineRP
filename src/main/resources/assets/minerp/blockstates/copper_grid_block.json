@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "minerp:block/copper_grid_block",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "minerp:block/copper_grid_block"
+    },
+    "axis=z": {
+      "model": "minerp:block/copper_grid_block",
+      "x": 90
+    }
+  }
+}

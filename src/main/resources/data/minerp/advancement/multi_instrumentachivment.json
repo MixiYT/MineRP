@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "minerp:copper_multi_tool"
+    },
+    "title": {
+      "translate": "advancements.multi_instrumentachivment.title"
+    },
+    "description": {
+      "translate": "advancements.multi_instrumentachivment.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "multi_instrumentachivment_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minerp:aluminium_multi_tool",
+              "minerp:copper_multi_tool"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "minerp:copper_age"
+}

@@ -1,0 +1,20 @@
+.gradle/
+build/
+run/
+.idea/
+.vscode/
+*.iml
+_mcreator_backup.zip
+# Local sessions and backups
+logs/
+*.log
+*.zip
+texture-backup-*/
+CODEX_PLAN.md
+handoff-images/codex-clipboard-*.png
+.env
+.env.*
+*.key
+*.pem
+*.jks
+*.p12

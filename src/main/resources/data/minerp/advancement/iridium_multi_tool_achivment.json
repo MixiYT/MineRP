@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minerp:iridium_multi_tool"
+    },
+    "title": {
+      "translate": "advancements.iridium_multi_tool_achivment.title"
+    },
+    "description": {
+      "translate": "advancements.iridium_multi_tool_achivment.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "iridium_multi_tool_achivment_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minerp:iridium_multi_tool"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "minerp:multi_tool_upgrade"
+}

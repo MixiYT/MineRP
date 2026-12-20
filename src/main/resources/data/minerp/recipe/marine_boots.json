@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "b b",
+    "ada"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:blue_fabric"
+    },
+    "b": {
+      "item": "minerp:green_fabric"
+    },
+    "d": {
+      "item": "minerp:dense_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:marine_boots",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+allprojects {
+ plugins.withId("net.neoforged.moddev") {
+  neoForge.runs.configureEach { if(name=="client") gameDirectory = file("build/pulse-run") }
+ }
+ afterEvaluate {
+  sourceSets.main.java.srcDir("src/test/pulse")
+  tasks.named("runClient") {
+   systemProperty "minerp.pulseTest","true"
+  }
+ }
+}

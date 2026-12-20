@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aba",
+    "aca"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:cloth"
+    },
+    "b": {
+      "item": "minerp:green_fabric"
+    },
+    "c": {
+      "item": "minerp:brown_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:city_armor_chestplate",
+    "count": 1
+  }
+}

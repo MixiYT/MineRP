@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minerp:iridium_pickaxe"
+  },
+  "base": {
+    "tag": "c:multitools"
+  },
+  "addition": {
+    "item": "minerp:upgrade_multi_tool"
+  },
+  "result": {
+    "id": "minerp:iridium_multi_tool"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "minerp:block/gov_terminal"
+    },
+    "facing=east": {
+      "model": "minerp:block/gov_terminal",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "minerp:block/gov_terminal",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "minerp:block/gov_terminal",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:tyre"
+    },
+    "b": {
+      "item": "minerp:yellow_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:police_armor_boots",
+    "count": 1
+  }
+}

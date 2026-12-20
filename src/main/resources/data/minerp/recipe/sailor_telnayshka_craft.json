@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "bab",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:cloth"
+    },
+    "b": {
+      "item": "minerp:blue_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:sailor_armor_chestplate",
+    "count": 1
+  }
+}

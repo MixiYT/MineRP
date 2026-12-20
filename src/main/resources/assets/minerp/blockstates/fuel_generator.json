@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "minerp:block/fuel_generator"
+    }
+  }
+}

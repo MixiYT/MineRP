@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minerp:block/glassmed2",
+    "up": "minerp:block/glassmed2",
+    "north": "minerp:block/glassmed1",
+    "east": "minerp:block/glassmed2",
+    "south": "minerp:block/glassmed1",
+    "west": "minerp:block/glassmed2",
+    "particle": "minerp:block/glassmed2"
+  },
+  "render_type": "cutout"
+}

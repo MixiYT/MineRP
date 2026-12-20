@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minerp:aluminiumlamp",
+    "minerp:copperlamp",
+    "minerp:aluminum_block",
+    "minerp:aluminum_ore"
+  ]
+}

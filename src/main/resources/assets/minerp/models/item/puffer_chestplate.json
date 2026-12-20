@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minerp:item/puffer_chestplate",
+    "layer1": "minerp:item/puffer_chestplate_overlay"
+  }
+}

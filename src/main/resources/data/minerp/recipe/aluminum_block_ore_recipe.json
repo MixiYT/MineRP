@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minerp:aluminum_block"
+    }
+  ],
+  "result": {
+    "id": "minerp:aluminum_ingot",
+    "count": 9
+  }
+}

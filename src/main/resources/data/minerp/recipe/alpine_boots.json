@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "b b",
+    "ada"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:gray_fabric"
+    },
+    "b": {
+      "item": "minerp:blue_fabric"
+    },
+    "d": {
+      "item": "minerp:dense_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:alpine_boots",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+allprojects {
+ plugins.withId("net.neoforged.moddev") {
+  neoForge.runs.configureEach { if(name=="client") gameDirectory = file("build/stress-run") }
+ }
+ afterEvaluate {
+  sourceSets.main.java.srcDir("src/test/stress")
+  tasks.named("runClient") {
+   systemProperty "minerp.stressTest","true"
+  }
+ }
+}

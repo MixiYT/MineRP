@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minerp:mineralcopper",
+    "minecraft:raw_gold",
+    "minecraft:ancient_debris",
+    "minecraft:raw_iron",
+    "minecraft:raw_copper",
+    "minerp:mineral_aluminium"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "minerp:aluminum_shovel"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minerp:aluminum_pickaxe"
+    },
+    {
+      "item": "minerp:aluminum_axe"
+    }
+  ],
+  "result": {
+    "id": "minerp:aluminium_multi_tool",
+    "count": 1
+  }
+}

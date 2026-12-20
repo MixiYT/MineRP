@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:dense_fabric"
+    },
+    "b": {
+      "item": "minerp:gray_fabric"
+    },
+    "c": {
+      "item": "minecraft:orange_stained_glass_pane"
+    }
+  },
+  "result": {
+    "id": "minerp:fire_armor_helmet",
+    "count": 1
+  }
+}

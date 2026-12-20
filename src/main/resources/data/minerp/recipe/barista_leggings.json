@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ada",
+    "a a",
+    "b b"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:brown_fabric"
+    },
+    "b": {
+      "item": "minerp:yellow_fabric"
+    },
+    "d": {
+      "item": "minerp:dense_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:barista_leggings",
+    "count": 1
+  }
+}

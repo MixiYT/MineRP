@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minerp:amethyst_upgrade"
+  },
+  "base": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "addition": {
+    "item": "minerp:aluminum_ingot"
+  },
+  "result": {
+    "id": "minerp:iridium_ingot"
+  }
+}

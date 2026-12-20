@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "bdb"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:iron_ingot"
+    },
+    "b": {
+      "tag": "minecraft:wool"
+    },
+    "c": {
+      "item": "minerp:bandage"
+    },
+    "d": {
+      "item": "minerp:adrenalin"
+    }
+  },
+  "result": {
+    "id": "minerp:big_medkit",
+    "count": 3
+  }
+}

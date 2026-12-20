@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minerp:italy_armor_helmet",
+    "minerp:france_helmet",
+    "minerp:germany_armor_helmet",
+    "minerp:norway_armor_helmet",
+    "minerp:britain_armor_helmet",
+    "minerp:spaned_armor_helmet",
+    "minerp:russia_armor_helmet",
+    "minerp:finland_armor_helmet",
+    "minerp:danya_armor_helmet"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:blue_fabric"
+    },
+    "b": {
+      "item": "minerp:dense_fabric"
+    },
+    "c": {
+      "item": "minerp:yellow_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:police_armor_chestplate",
+    "count": 1
+  }
+}

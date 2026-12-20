@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "minerp:block/aluminum_ore_block",
+    "particle": "minerp:block/aluminum_ore_block"
+  },
+  "render_type": "solid"
+}

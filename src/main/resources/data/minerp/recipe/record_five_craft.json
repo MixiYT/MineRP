@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " d "
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:classic_bank_card"
+    },
+    "b": {
+      "item": "minecraft:copper_ingot"
+    },
+    "c": {
+      "tag": "minecraft:record"
+    },
+    "d": {
+      "item": "minerp:bank_card"
+    }
+  },
+  "result": {
+    "id": "minerp:music_disk_2",
+    "count": 1
+  }
+}

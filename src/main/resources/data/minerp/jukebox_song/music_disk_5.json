@@ -1,0 +1,8 @@
+{
+  "comparator_output": 0,
+  "description": {
+    "translate": "item.minerp.music_disk_5.desc"
+  },
+  "length_in_seconds": 200.5,
+  "sound_event": "minerp:smashmouth_allstar"
+}

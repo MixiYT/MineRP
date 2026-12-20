@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aaa",
+    "b b",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:blue_fabric"
+    },
+    "b": {
+      "item": "minerp:black_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:track_leggings",
+    "count": 1
+  }
+}

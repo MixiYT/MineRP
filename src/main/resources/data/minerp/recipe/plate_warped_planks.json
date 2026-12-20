@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:warped_stem"
+    }
+  },
+  "result": {
+    "id": "minecraft:warped_pressure_plate",
+    "count": 4
+  }
+}

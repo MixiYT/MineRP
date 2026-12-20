@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "minerp:puffer_helmet",
+    "minerp:puffer_chestplate",
+    "minerp:puffer_leggings",
+    "minerp:puffer_boots",
+    "minerp:basic_helmet",
+    "minerp:basic_chestplate",
+    "minerp:basic_leggings",
+    "minerp:basic_boots",
+    "minerp:fleece_helmet",
+    "minerp:fleece_chestplate",
+    "minerp:fleece_leggings",
+    "minerp:fleece_boots"
+  ]
+}

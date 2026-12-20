@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "a a",
+    "b b",
+    "t t"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:black_fabric"
+    },
+    "b": {
+      "item": "minerp:dense_fabric"
+    },
+    "t": {
+      "item": "minerp:tyre"
+    }
+  },
+  "result": {
+    "id": "minerp:hoodie_boots",
+    "count": 1
+  }
+}

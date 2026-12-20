@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minerp:block/bricket",
+    "up": "minerp:block/bricket",
+    "north": "minerp:block/bricket_ruf",
+    "east": "minerp:block/bricket",
+    "south": "minerp:block/bricket_ruf",
+    "west": "minerp:block/bricket",
+    "particle": "minerp:block/bricket"
+  },
+  "render_type": "solid"
+}

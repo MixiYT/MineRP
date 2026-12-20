@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:aluminumgrid"
+    },
+    "b": {
+      "item": "minerp:aluminum_block"
+    }
+  },
+  "result": {
+    "id": "minerp:aluminium_grid_block",
+    "count": 1
+  }
+}

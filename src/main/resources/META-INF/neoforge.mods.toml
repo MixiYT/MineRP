@@ -1,0 +1,47 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Apache License version 2.0"
+
+[[mods]]
+modId="minerp"
+version="26.31"
+displayName="MineRP"
+displayURL="https://www.youtube.com/@Mix_Gaming-et8mm"
+logoFile="logo.png"
+credits="Thanks you for download to this mod!"
+authors="MixiYT"
+description="\u0414\u0430\u043D\u043D\u044B\u0439 \u043C\u043E\u0434 \u0434\u043E\u0431\u0430\u0432\u043B\u044F\u0435\u0442 \u043C\u043D\u043E\u0433\u043E \u043D\u0443\u0436\u043D\u044B\u0445 \u0438 \u043F\u043E\u043B\u0435\u0437\u043D\u044B\u0445 \u043F\u0440\u0435\u0434\u043C\u0435\u0442\u043E\u0432 \u043D\u0443\u0436\u043D\u044B\u0445 \u0434\u043B\u044F RP \u0438\u0433\u0440\u044B, \u0438\u043B\u0438 \u0436\u0435 \u043F\u0440\u043E\u0441\u0442\u043E \u0432\u044B\u0436\u0438\u0432\u0430\u043D\u0438\u044F. \u041C\u043E\u0434 \u0432\u043A\u043B\u044E\u0447\u0430\u0435\u0442 \u0432 \u0441\u0435\u0431\u044F \u043E\u0434\u0435\u0436\u0434\u0443 \u0438 \u0441\u043D\u0430\u0440\u044F\u0436\u0435\u043D\u0438\u0435 \u0440\u0430\u0437\u043D\u044B\u0445 \u0441\u0442\u0440\u0430\u043D, \u043D\u043E\u0432\u044B\u0435 \u043F\u0440\u0435\u0434\u043C\u0435\u0442\u044B, \u0440\u0443\u0434\u044B \u0438 \u0431\u043B\u043E\u043A\u0438 \u0434\u043B\u044F \u0432\u044B\u0436\u0438\u0432\u0430\u043D\u0438\u044F, \u0430 \u0442\u0430\u043A\u0436\u0435 \u0431\u043B\u043E\u043A\u0438 \u043F\u043E\u043B\u0435\u0437\u043D\u044B\u0435 \u0434\u043B\u044F \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u044F \u043A\u0430\u0440\u0442. \u042D\u0442\u043E\u0442 \u043C\u043E\u0434 \u0442\u043E\u0447\u043D\u043E \u0440\u0430\u0437\u043D\u043E\u043E\u0431\u0440\u0430\u0437\u0438\u0442 RP \u0432\u044B\u0436\u0438\u0432\u0430\u043D\u0438\u044F \u0438\u043B\u0438 \u0440\u0430\u0437\u043B\u0438\u0447\u043D\u044B\u0435 \u043A\u0430\u0440\u0442\u044B) \u041C\u043E\u0434 \u043F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0435\u0442 \u0440\u0430\u0437\u0440\u0430\u0431\u0430\u0442\u044B\u0432\u0430\u0442\u044C\u0441\u044F \u0438 \u0431\u0443\u0434\u0435\u0442 \u043F\u043E\u043B\u0443\u0447\u0430\u0442\u044C \u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F. \u041D\u0430\u0434\u0435\u044E\u0441\u044C \u044D\u0442\u043E\u0442 \u043C\u043E\u0434 \u0432\u0430\u043C \u043F\u043E\u043D\u0440\u0430\u0432\u0438\u0442\u044C\u0441\u044F :)   This mod adds a lot of necessary and useful items needed for RP games, or just survival. The mod includes clothes and equipment from different countries, new items, ores and blocks for survival, as well as blocks useful for creating maps. This mod will definitely diversify the survival RP or various maps) The mod continues to be developed and will receive updates. I hope you like this mod :)"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+
+[[mixins]]
+config="minerp.mixins.json"
+# End of user code block custom mixins
+
+[[dependencies.minerp]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.232,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.minerp]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration
+[[dependencies.minerp]]
+    modId="curios"
+    type="optional"
+    versionRange="[9.5.1,10)"
+    ordering="AFTER"
+    side="BOTH"

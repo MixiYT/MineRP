@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "minerp:block/bankomat"
+    },
+    "facing=east": {
+      "model": "minerp:block/bankomat",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "minerp:block/bankomat",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "minerp:block/bankomat",
+      "y": 270
+    }
+  }
+}

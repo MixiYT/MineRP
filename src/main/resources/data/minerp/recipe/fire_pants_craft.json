@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "c c",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:dense_fabric"
+    },
+    "b": {
+      "item": "minerp:red_fabric"
+    },
+    "c": {
+      "item": "minerp:yellow_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:fire_armor_leggings",
+    "count": 1
+  }
+}

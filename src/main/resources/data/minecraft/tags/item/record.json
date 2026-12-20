@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:music_disc_stal",
+    "minecraft:music_disc_strad",
+    "minecraft:music_disc_11",
+    "minecraft:music_disc_13",
+    "minecraft:music_disc_far",
+    "minecraft:music_disc_mellohi",
+    "minecraft:music_disc_cat",
+    "minerp:music_disk_7",
+    "minecraft:music_disc_chirp",
+    "minecraft:music_disc_ward",
+    "minerp:music_disk_5",
+    "minerp:music_disk_6",
+    "minerp:music_disk_3",
+    "minerp:music_disk_4",
+    "minerp:music_disk_1",
+    "minecraft:recovery_compass",
+    "minerp:music_disk_2",
+    "minecraft:music_disc_wait",
+    "minecraft:music_disc_blocks",
+    "minecraft:music_disc_mall"
+  ]
+}

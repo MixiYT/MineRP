@@ -1,0 +1,91 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "parcel": "minerp:block/parcel",
+    "particle": "#parcel"
+  },
+  "elements": [
+    {
+      "from": [
+        3.0,
+        5.0,
+        3.5
+      ],
+      "to": [
+        13.0,
+        11.0,
+        12.5
+      ],
+      "faces": {
+        "east": {
+          "texture": "#parcel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#parcel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#parcel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#parcel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#parcel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#parcel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ],
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "minerp:item/sealed_parcel_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "minerp:item/sealed_parcel_3"
+    }
+  ]
+}

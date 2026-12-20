@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minerp:cristalix_pickaxe"
+  },
+  "base": {
+    "item": "minerp:iridium_ingot"
+  },
+  "addition": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "result": {
+    "id": "minerp:iridium_pickaxe"
+  }
+}

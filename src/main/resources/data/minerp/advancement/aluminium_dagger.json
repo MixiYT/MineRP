@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minerp:aluminum_sword"
+    },
+    "title": {
+      "translate": "advancements.aluminium_dagger.title"
+    },
+    "description": {
+      "translate": "advancements.aluminium_dagger.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "aluminium_dagger_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minerp:aluminum_sword"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "minerp:aluminium_age"
+}

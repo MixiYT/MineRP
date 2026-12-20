@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "minerp:block/aluminiumfourwindow"
+    },
+    "facing=east": {
+      "model": "minerp:block/aluminiumfourwindow",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "minerp:block/aluminiumfourwindow",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "minerp:block/aluminiumfourwindow",
+      "y": 270
+    }
+  }
+}

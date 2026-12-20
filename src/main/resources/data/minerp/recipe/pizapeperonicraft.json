@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minerp:pizza_dough"
+    },
+    {
+      "item": "minecraft:beef"
+    }
+  ],
+  "result": {
+    "id": "minerp:pizza_pepperoni",
+    "count": 1
+  }
+}

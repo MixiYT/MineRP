@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "pt"
+  ],
+  "key": {
+    "p": {
+      "item": "minerp:brain_processor"
+    },
+    "t": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "result": {
+    "id": "minerp:genius_processor"
+  }
+}

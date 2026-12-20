@@ -1,0 +1,23 @@
+{
+  "display": {
+    "background": "minerp:textures/screens/nyzho.png",
+    "icon": {
+      "id": "minerp:lr_10000"
+    },
+    "title": {
+      "translate": "advancements.the_mod.title"
+    },
+    "description": {
+      "translate": "advancements.the_mod.descr"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "the_mod_0": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

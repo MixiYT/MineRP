@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "stairs_large",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:crimson_stem"
+    }
+  },
+  "result": {
+    "id": "minecraft:crimson_stairs",
+    "count": 16
+  }
+}

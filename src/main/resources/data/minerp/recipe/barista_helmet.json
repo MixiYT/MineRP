@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aba",
+    "d d"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:brown_fabric"
+    },
+    "b": {
+      "item": "minerp:yellow_fabric"
+    },
+    "d": {
+      "item": "minerp:dense_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:barista_helmet",
+    "count": 1
+  }
+}

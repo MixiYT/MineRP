@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "minerp:item/copper_shovel_je1_be1"
+  }
+}

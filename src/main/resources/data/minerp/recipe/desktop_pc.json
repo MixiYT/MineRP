@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_pane"
+    },
+    {
+      "item": "minerp:brain_processor"
+    },
+    {
+      "item": "minerp:brain_ram"
+    },
+    {
+      "item": "minerp:brain_mother_plate"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "result": {
+    "id": "minerp:desktop_pc"
+  }
+}

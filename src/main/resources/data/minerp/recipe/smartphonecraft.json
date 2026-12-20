@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cde",
+    " f "
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:glue"
+    },
+    "b": {
+      "item": "minerp:lens"
+    },
+    "c": {
+      "item": "minerp:battery"
+    },
+    "d": {
+      "item": "minerp:circuit_board"
+    },
+    "e": {
+      "item": "minerp:display"
+    },
+    "f": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "minerp:smartphone",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minerp:lapis_dagger",
+    "minerp:aluminium_multi_tool",
+    "minerp:copper_multi_tool",
+    "minerp:aluminum_sword",
+    "minerp:copper_sword",
+    "minerp:crystal_sword",
+    "minerp:iridium_multi_tool"
+  ]
+}

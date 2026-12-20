@@ -1,0 +1,9 @@
+{
+  "parent": "minerp:custom/trashcan",
+  "textures": {
+    "all": "minerp:block/coppertrashcan",
+    "particle": "minerp:block/coppertrashcan",
+    "0": "minerp:block/coppertrashcan"
+  },
+  "render_type": "solid"
+}

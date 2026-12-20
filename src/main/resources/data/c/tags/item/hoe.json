@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:wooden_hoe",
+    "minecraft:golden_hoe",
+    "minecraft:stone_hoe",
+    "minerp:aluminum_hoe",
+    "minecraft:netherite_hoe",
+    "minerp:copper_hoe",
+    "minecraft:diamond_hoe",
+    "minecraft:iron_hoe"
+  ]
+}

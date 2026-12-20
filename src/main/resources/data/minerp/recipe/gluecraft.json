@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 1,
+  "cookingtime": 40,
+  "ingredient": {
+    "tag": "minecraft:small_flowers"
+  },
+  "result": {
+    "id": "minerp:glue"
+  }
+}

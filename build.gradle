@@ -1,0 +1,201 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+version = '26.31'
+group = 'minerp'
+def military = providers.gradleProperty('military').isPresent()
+base.archivesName = military ? 'minerp-military' : 'minerp'
+tasks.named('processResources') {
+    ['fuel_generator','power_pole','power_cable','grid_battery','transformer','power_station'].each { id ->
+        exclude "data/minerp/recipe/${id}.json", "data/minerp/loot_table/blocks/${id}.json"
+    }
+}
+if (military) {
+    sourceSets.main.resources.srcDir('src/military/resources')
+    tasks.named('processResources') {
+        filesMatching('META-INF/neoforge.mods.toml') {
+            filter { line -> line.replace('displayName="MineRP"', 'displayName="MineRP Military"').replace('version="26.31"', 'version="26.31-military"') }
+        }
+    }
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    maven {
+        url = 'https://maven.theillusivec4.top/'
+        content { includeGroup 'top.theillusivec4.curios' }
+    }
+}
+
+dependencies {
+    compileOnly 'top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1'
+    runtimeOnly 'top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1'
+}
+
+neoForge {
+    version = '21.1.232'
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+        }
+
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+    }
+
+    mods {
+        minerp {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.register('checkExchange', JavaExec) {
+    dependsOn classes
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = file('src/test/ExchangeTest.java').absolutePath
+    enableAssertions = true
+}
+
+tasks.named('check') {
+    dependsOn 'checkExchange'
+}
+
+tasks.register('compileCivicTest', JavaCompile) {
+    dependsOn classes
+    source = files('src/test/CivicTest.java')
+    classpath = sourceSets.main.runtimeClasspath
+    destinationDirectory = layout.buildDirectory.dir('civicTest')
+}
+
+tasks.register('checkCivic', JavaExec) {
+    dependsOn compileCivicTest
+    classpath = files(compileCivicTest) + sourceSets.main.runtimeClasspath
+    mainClass = 'minerp.data.CivicTest'
+    enableAssertions = true
+}
+
+tasks.named('check') {
+    dependsOn 'checkCivic'
+}
+tasks.register('compileDeliveryTest', JavaCompile) {
+    dependsOn classes
+    source = files('src/test/DeliveryTest.java')
+    classpath = sourceSets.main.runtimeClasspath
+    destinationDirectory = layout.buildDirectory.dir('deliveryTest')
+}
+
+tasks.register('checkDelivery', JavaExec) {
+    dependsOn compileDeliveryTest
+    classpath = files(compileDeliveryTest) + sourceSets.main.runtimeClasspath
+    mainClass = 'minerp.data.DeliveryTest'
+    enableAssertions = true
+}
+
+tasks.named('check') {
+    dependsOn 'checkDelivery'
+}
+
+tasks.register('compileHomeTest', JavaCompile) {
+    dependsOn classes
+    source = files('src/test/HomeTest.java')
+    classpath = sourceSets.main.runtimeClasspath
+    destinationDirectory = layout.buildDirectory.dir('homeTest')
+}
+
+tasks.register('checkHome', JavaExec) {
+    dependsOn compileHomeTest
+    classpath = files(compileHomeTest) + sourceSets.main.runtimeClasspath
+    mainClass = 'minerp.data.HomeTest'
+    enableAssertions = true
+}
+
+tasks.named('check') {
+    dependsOn 'checkHome'
+}
+
+tasks.register('compileShopTest', JavaCompile) {
+    dependsOn classes
+    source = files('src/test/ShopTest.java')
+    classpath = sourceSets.main.runtimeClasspath
+    destinationDirectory = layout.buildDirectory.dir('shopTest')
+}
+
+tasks.register('checkShop', JavaExec) {
+    dependsOn compileShopTest
+    classpath = files(compileShopTest) + sourceSets.main.runtimeClasspath
+    mainClass = 'minerp.data.ShopTest'
+    enableAssertions = true
+}
+
+tasks.named('check') {
+    dependsOn 'checkShop'
+}
+
+tasks.register('compileRackTest', JavaCompile) {
+    dependsOn classes
+    source = files('src/test/RackTest.java')
+    classpath = sourceSets.main.runtimeClasspath
+    destinationDirectory = layout.buildDirectory.dir('rackTest')
+}
+
+tasks.register('checkRack', JavaExec) {
+    dependsOn compileRackTest
+    classpath = files(compileRackTest) + sourceSets.main.runtimeClasspath
+    mainClass = 'minerp.data.RackTest'
+    enableAssertions = true
+}
+
+tasks.named('check') {
+    dependsOn 'checkRack'
+}
+
+tasks.register('compileAppTest', JavaCompile) {
+    dependsOn classes
+    source = files('src/test/AppTest.java')
+    classpath = sourceSets.main.runtimeClasspath
+    destinationDirectory = layout.buildDirectory.dir('appTest')
+}
+
+tasks.register('checkApp', JavaExec) {
+    dependsOn compileAppTest
+    classpath = files(compileAppTest) + sourceSets.main.runtimeClasspath
+    mainClass = 'minerp.data.AppTest'
+    enableAssertions = true
+}
+
+tasks.named('check') {
+    dependsOn 'checkApp'
+}
+
+tasks.register('compileChargeTest', JavaCompile) {
+    dependsOn classes
+    source = files('src/test/charging/ChargeTest.java')
+    classpath = sourceSets.main.runtimeClasspath
+    destinationDirectory = layout.buildDirectory.dir('chargeTest')
+}
+
+tasks.register('checkCharge', JavaExec) {
+    dependsOn compileChargeTest
+    classpath = files(compileChargeTest) + sourceSets.main.runtimeClasspath
+    mainClass = 'minerp.data.ChargeTest'
+    enableAssertions = true
+}
+
+tasks.named('check') {
+    dependsOn 'checkCharge'
+}
+

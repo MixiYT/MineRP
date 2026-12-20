@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "minerp:block/briket"
+    },
+    "facing=east": {
+      "model": "minerp:block/briket",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "minerp:block/briket",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "minerp:block/briket",
+      "y": 270
+    }
+  }
+}

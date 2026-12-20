@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minerp:block/torg_automat",
+    "up": "minerp:block/torg_automat",
+    "north": "minerp:block/restart",
+    "east": "minerp:block/torg_automat",
+    "south": "minerp:block/torg_automat",
+    "west": "minerp:block/torg_automat",
+    "particle": "minerp:block/torg_automat"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minerp:block/bankomat1",
+    "up": "minerp:block/bankomat1",
+    "north": "minerp:block/bankomat2",
+    "east": "minerp:block/bankomat1",
+    "south": "minerp:block/bankomat1",
+    "west": "minerp:block/bankomat1",
+    "particle": "minerp:block/bankomat1"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:aluminum_block"
+    },
+    "b": {
+      "item": "minecraft:light_gray_concrete"
+    },
+    "c": {
+      "item": "minecraft:stone_button"
+    },
+    "d": {
+      "item": "minerp:classic_bank_card"
+    }
+  },
+  "result": {
+    "id": "minerp:bankomat",
+    "count": 1
+  }
+}

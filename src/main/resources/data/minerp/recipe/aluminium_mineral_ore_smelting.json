@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 0.42,
+  "cookingtime": 120,
+  "ingredient": {
+    "item": "minerp:mineral_aluminium"
+  },
+  "result": {
+    "id": "minerp:aluminum_ingot"
+  }
+}

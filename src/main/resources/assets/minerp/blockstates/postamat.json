@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "minerp:block/postamat" },
+    "facing=east": { "model": "minerp:block/postamat", "y": 90 },
+    "facing=south": { "model": "minerp:block/postamat", "y": 180 },
+    "facing=west": { "model": "minerp:block/postamat", "y": 270 }
+  }
+}

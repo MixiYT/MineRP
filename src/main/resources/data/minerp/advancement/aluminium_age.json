@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minerp:aluminum_ingot"
+    },
+    "title": {
+      "translate": "advancements.aluminium_age.title"
+    },
+    "description": {
+      "translate": "advancements.aluminium_age.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "aluminium_age_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minerp:aluminum_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "minerp:the_mod"
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minerp:brown_fabric",
+    "minerp:black_fabric",
+    "minerp:dense_fabric",
+    "minerp:blue_fabric",
+    "minerp:yellow_fabric",
+    "minerp:green_fabric",
+    "minerp:red_fabric",
+    "minerp:cloth",
+    "minerp:gray_fabric"
+  ]
+}

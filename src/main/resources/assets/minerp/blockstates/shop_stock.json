@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "minerp:block/shop_stock" },
+    "facing=east": { "model": "minerp:block/shop_stock", "y": 90 },
+    "facing=south": { "model": "minerp:block/shop_stock", "y": 180 },
+    "facing=west": { "model": "minerp:block/shop_stock", "y": 270 }
+  }
+}

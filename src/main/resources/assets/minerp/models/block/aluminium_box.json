@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minerp:block/aliuiashchik4",
+    "up": "minerp:block/aliuiashchik4",
+    "north": "minerp:block/aliuiashchik",
+    "east": "minerp:block/aliuiashchik2",
+    "south": "minerp:block/aliuiashchik3",
+    "west": "minerp:block/aliuiashchik2",
+    "particle": "minerp:block/aliuiashchik4"
+  },
+  "render_type": "solid"
+}

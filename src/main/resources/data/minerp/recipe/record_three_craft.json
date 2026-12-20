@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "tag": "minecraft:dirt"
+    },
+    "b": {
+      "item": "minecraft:moss_block"
+    },
+    "c": {
+      "tag": "minecraft:record"
+    }
+  },
+  "result": {
+    "id": "minerp:music_disk_5",
+    "count": 1
+  }
+}

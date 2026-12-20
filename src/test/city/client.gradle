@@ -1,0 +1,11 @@
+allprojects {
+ plugins.withId("net.neoforged.moddev") {
+  neoForge.runs.configureEach { if(name=="client") gameDirectory = file("build/city-run") }
+ }
+ afterEvaluate {
+  sourceSets.main.java.srcDir("src/test/city")
+  tasks.named("runClient") {
+   systemProperty "minerp.cityTest","true"
+  }
+ }
+}

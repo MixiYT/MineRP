@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aba",
+    "aca"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:black_fabric"
+    },
+    "b": {
+      "item": "minerp:cloth"
+    },
+    "c": {
+      "item": "minerp:red_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:gentleman_armor_chestplate",
+    "count": 1
+  }
+}

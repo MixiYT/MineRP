@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minerp:block/metal_restblock",
+    "up": "minerp:block/metal_restblock",
+    "north": "minerp:block/metal_restart",
+    "east": "minerp:block/metal_restblock",
+    "south": "minerp:block/metal_restblock",
+    "west": "minerp:block/metal_restblock",
+    "particle": "minerp:block/metal_restblock"
+  },
+  "render_type": "solid"
+}

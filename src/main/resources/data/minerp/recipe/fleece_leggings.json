@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ddd",
+    "a a",
+    "s s"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:cloth"
+    },
+    "d": {
+      "item": "minerp:dense_fabric"
+    },
+    "s": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "id": "minerp:fleece_leggings",
+    "count": 1
+  }
+}

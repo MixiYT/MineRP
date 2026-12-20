@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "minerp:block/desktop_pc",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "minerp:block/desktop_pc",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "minerp:block/desktop_pc",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "minerp:block/desktop_pc",
+      "y": 270
+    }
+  }
+}

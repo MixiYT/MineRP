@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aba",
+    "a a",
+    "d d"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:blue_fabric"
+    },
+    "b": {
+      "item": "minerp:dense_fabric"
+    },
+    "d": {
+      "item": "minerp:cloth"
+    }
+  },
+  "result": {
+    "id": "minerp:denim_leggings",
+    "count": 1
+  }
+}

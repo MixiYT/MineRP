@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:golden_axe",
+    "minecraft:stone_axe",
+    "minerp:aluminum_axe",
+    "minecraft:netherite_axe",
+    "minerp:copper_axe",
+    "minerp:blood_axe",
+    "minecraft:diamond_axe",
+    "minecraft:iron_axe"
+  ]
+}

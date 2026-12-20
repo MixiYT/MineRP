@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minerp:item/fleece_helmet",
+    "layer1": "minerp:item/fleece_helmet_overlay"
+  }
+}

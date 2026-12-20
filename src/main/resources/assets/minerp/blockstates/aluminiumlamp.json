@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "minerp:block/aluminiumlamp"
+    },
+    "facing=east": {
+      "model": "minerp:block/aluminiumlamp",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "minerp:block/aluminiumlamp",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "minerp:block/aluminiumlamp",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "minerp:block/aluminiumlamp",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "minerp:block/aluminiumlamp",
+      "x": 90
+    }
+  }
+}

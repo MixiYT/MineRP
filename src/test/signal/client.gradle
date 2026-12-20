@@ -1,0 +1,11 @@
+allprojects {
+ plugins.withId("net.neoforged.moddev") {
+  neoForge.runs.configureEach { if(name=="client") gameDirectory = file("build/signal-run") }
+ }
+ afterEvaluate {
+  sourceSets.main.java.srcDir("src/test/signal")
+  tasks.named("runClient") {
+   systemProperty "minerp.signalTest","true"
+  }
+ }
+}

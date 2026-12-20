@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minerp:cristalix_pickaxe",
+    "minerp:experience_pickaxe",
+    "minerp:aluminum_pickaxe",
+    "minerp:stick_pickaxe",
+    "minerp:aluminium_multi_tool",
+    "minerp:iridium_pickaxe",
+    "minerp:copper_multi_tool",
+    "minerp:copper_pickaxe",
+    "minerp:iridium_multi_tool"
+  ]
+}

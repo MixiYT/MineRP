@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "minerp:block/gov_terminal",
+    "side": "minecraft:block/smooth_stone",
+    "top": "minecraft:block/iron_block"
+  }
+}

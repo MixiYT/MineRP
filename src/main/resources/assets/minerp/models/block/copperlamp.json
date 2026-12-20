@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minerp:block/copper_lamp",
+    "up": "minerp:block/copper_lamp",
+    "north": "minerp:block/copper_lamp",
+    "east": "minerp:block/copper_lamp",
+    "south": "minerp:block/copper_lamp",
+    "west": "minerp:block/copper_lamp",
+    "particle": "minerp:block/copper_lamp"
+  },
+  "render_type": "solid"
+}

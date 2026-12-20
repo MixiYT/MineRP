@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:copperdoublewindow"
+    }
+  },
+  "result": {
+    "id": "minerp:copperfourwindow",
+    "count": 2
+  }
+}

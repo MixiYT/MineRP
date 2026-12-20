@@ -1,0 +1,9 @@
+{
+  "parent": "minerp:custom/trashcans",
+  "textures": {
+    "all": "minerp:block/alminim_can",
+    "particle": "minerp:block/alminim_can",
+    "0": "minerp:block/alminim_can"
+  },
+  "render_type": "solid"
+}

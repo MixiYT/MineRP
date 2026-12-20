@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "minerp:copper_pickaxe"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minerp:copper_axe"
+    },
+    {
+      "item": "minerp:copper_shovel"
+    }
+  ],
+  "result": {
+    "id": "minerp:copper_multi_tool",
+    "count": 1
+  }
+}

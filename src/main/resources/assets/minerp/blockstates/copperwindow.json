@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "minerp:block/copperwindow"
+    },
+    "facing=east": {
+      "model": "minerp:block/copperwindow",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "minerp:block/copperwindow",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "minerp:block/copperwindow",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "minerp:block/copperwindow",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "minerp:block/copperwindow",
+      "x": 90
+    }
+  }
+}

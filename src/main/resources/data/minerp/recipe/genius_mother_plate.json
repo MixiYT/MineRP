@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "pt"
+  ],
+  "key": {
+    "p": {
+      "item": "minerp:brain_mother_plate"
+    },
+    "t": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "result": {
+    "id": "minerp:genius_mother_plate"
+  }
+}

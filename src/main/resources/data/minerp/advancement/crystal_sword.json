@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minerp:crystal_sword"
+    },
+    "title": {
+      "translate": "advancements.crystal_sword.title"
+    },
+    "description": {
+      "translate": "advancements.crystal_sword.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "crystal_sword_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minerp:crystal_sword"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "minerp:amethyst_achivment"
+}

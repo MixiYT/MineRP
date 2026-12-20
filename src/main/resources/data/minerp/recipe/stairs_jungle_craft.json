@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "stairs_large",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:jungle_log"
+    }
+  },
+  "result": {
+    "id": "minecraft:jungle_stairs",
+    "count": 16
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minerp:upgrade_multi_tool"
+    },
+    "title": {
+      "translate": "advancements.multi_tool_upgrade.title"
+    },
+    "description": {
+      "translate": "advancements.multi_tool_upgrade.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "multi_tool_upgrade_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minerp:upgrade_multi_tool"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "minerp:iridium_pickaxe_achivment"
+}

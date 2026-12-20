@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aba",
+    "cac"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:red_fabric"
+    },
+    "b": {
+      "item": "minerp:yellow_fabric"
+    },
+    "c": {
+      "item": "minerp:dense_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:fire_armor_chestplate",
+    "count": 1
+  }
+}

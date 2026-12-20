@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "b b",
+    "ada"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:green_fabric"
+    },
+    "b": {
+      "item": "minerp:yellow_fabric"
+    },
+    "d": {
+      "item": "minerp:dense_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:forest_boots",
+    "count": 1
+  }
+}

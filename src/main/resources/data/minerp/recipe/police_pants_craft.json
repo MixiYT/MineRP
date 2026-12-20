@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "b b",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:dense_fabric"
+    },
+    "b": {
+      "item": "minerp:blue_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:police_armor_leggings",
+    "count": 1
+  }
+}

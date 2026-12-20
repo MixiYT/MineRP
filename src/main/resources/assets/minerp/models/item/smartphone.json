@@ -1,0 +1,7 @@
+{
+  "parent": "minerp:custom/model",
+  "textures": {
+    "1": "minerp:block/xiaominote13pro5g",
+    "particle": "minerp:item/smartphonea"
+  }
+}

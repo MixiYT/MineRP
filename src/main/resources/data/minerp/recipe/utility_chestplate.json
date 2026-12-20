@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "a a",
+    "aba",
+    "bab"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:green_fabric"
+    },
+    "b": {
+      "item": "minerp:cloth"
+    }
+  },
+  "result": {
+    "id": "minerp:utility_chestplate",
+    "count": 1
+  }
+}

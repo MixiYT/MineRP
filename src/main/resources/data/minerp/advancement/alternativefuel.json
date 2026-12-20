@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minerp:briket"
+    },
+    "title": {
+      "translate": "advancements.alternativefuel.title"
+    },
+    "description": {
+      "translate": "advancements.alternativefuel.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "alternativefuel_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minerp:briket"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "minerp:the_mod"
+}

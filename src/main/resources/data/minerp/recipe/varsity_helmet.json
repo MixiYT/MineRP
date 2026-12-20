@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aba",
+    "d d"
+  ],
+  "key": {
+    "a": {
+      "item": "minerp:red_fabric"
+    },
+    "b": {
+      "item": "minerp:brown_fabric"
+    },
+    "d": {
+      "item": "minerp:dense_fabric"
+    }
+  },
+  "result": {
+    "id": "minerp:varsity_helmet",
+    "count": 1
+  }
+}
